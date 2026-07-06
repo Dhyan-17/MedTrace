@@ -1,0 +1,10 @@
+node_modules/
+.env
+.env.*
+dist/
+build/
+coverage/
+*.log
+.refact/
+.vscode/
+.DS_Store
